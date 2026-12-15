@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-07T19:14:46.073041",
+  "generated_at": "2026-12-15T01:25:11.423641",
   "source": "https://cdn.jsdelivr.net/gh/Guovin/iptv-api@gd/output/result.m3u",
   "stats": {
     "tested": 1619,
-    "playable": 216,
-    "unplayable": 1403
+    "playable": 223,
+    "unplayable": 1396
   },
   "groups": {
     "📡卫视频道": {
-      "count": 60
+      "count": 59
     },
     "📺央视频道": {
-      "count": 35
+      "count": 39
     },
     "☘️四川频道": {
-      "count": 15
+      "count": 16
     },
     "☘️河北频道": {
       "count": 15
     },
     "☘️江苏频道": {
-      "count": 12
+      "count": 13
     },
     "☘️安徽频道": {
       "count": 10
@@ -59,6 +59,9 @@
       "count": 3
     },
     "☘️吉林频道": {
+      "count": 2
+    },
+    "🪁动画频道": {
       "count": 2
     },
     "☘️河南频道": {
